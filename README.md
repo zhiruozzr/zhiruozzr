@@ -125,10 +125,6 @@ Always happy to connect with researchers, economists, developers, and curious mi
 
   <br><br>
 
-  <b>Stay curious. Keep creating. Never stop exploring.</b>
-
-  <br><br>
-
   <sub>All research, code, and views expressed on this personal profile are my own and do not necessarily represent those of the Reserve Bank of New Zealand.</sub>
 
 </div>
